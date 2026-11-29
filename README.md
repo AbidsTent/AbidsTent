@@ -73,4 +73,5 @@ I'm building toward early-career opportunities in **data analysis, BI/report dev
 - [LinkedIn](https://www.linkedin.com/in/abidsharier-21301177/)
 - [GitHub](https://github.com/AbidsTent)
 - [Portfolio](https://abidstent.github.io/Portfolio-Website/?utm_source=github&utm_medium=referral&utm_campaign=portfolio)
+  
 *Learning continuously. Building deliberately. Documenting what matters.*
